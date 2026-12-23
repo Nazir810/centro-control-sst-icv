@@ -1,0 +1,15 @@
+CENTRO DE CONTROL SST ICV - PROTOTIPO WEB
+
+Archivos: index.html, data.json, personajes-icv.png
+
+Para probar localmente: extraer ZIP, abrir terminal en la carpeta y ejecutar: python -m http.server 8000. Visitar http://localhost:8000
+
+Para publicar: desplegar los tres archivos en Azure Static Web Apps u otro hosting estatico. NO publique el libro Excel completo.
+
+Sincronizacion futura: Power Automate con cuenta corporativa detecta cambio en OneDrive, servicio autenticado lee tablas/rangos del Excel, valida y agrega indicadores anonimizados, publica data.json de manera atomica. Configurar permisos y autorizacion TI. La sincronizacion NO esta configurada.
+
+Abadi se usa si la fuente esta instalada en el equipo visitante. Para garantizarla, incluir una fuente web con licencia de redistribucion valida.
+
+Los datos son un corte de diciembre 2026, no una fuente en vivo. No incluye datos personales.
+
+MODULOS ADICIONALES: modules.json incluye indicadores agregados PROSEMEH, EDC, CPHS y SSOMA. Algunos datos PROSEMEH son EJEMPLOS; CPHS tiene discrepancia de año 2026/2027; SSOMA incluye macros no ejecutadas. Validar antes de uso publico.

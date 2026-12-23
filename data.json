@@ -1,0 +1,117 @@
+{
+  "period": "Diciembre 2026",
+  "planned": 392,
+  "done": 21,
+  "people": 17,
+  "roles": [
+    {
+      "name": "Jefe de Operaciones",
+      "people": 3,
+      "planned": 60,
+      "done": 6
+    },
+    {
+      "name": "Jefe de Maquinaria",
+      "people": 2,
+      "planned": 46,
+      "done": 6
+    },
+    {
+      "name": "Jefe Taller",
+      "people": 4,
+      "planned": 96,
+      "done": 3
+    },
+    {
+      "name": "Jefe de Turno",
+      "people": 4,
+      "planned": 96,
+      "done": 3
+    },
+    {
+      "name": "Supervisor Neumáticos",
+      "people": 1,
+      "planned": 22,
+      "done": 1
+    },
+    {
+      "name": "Supervisor Tronadura",
+      "people": 2,
+      "planned": 48,
+      "done": 1
+    },
+    {
+      "name": "Topógrafo",
+      "people": 1,
+      "planned": 24,
+      "done": 1
+    }
+  ],
+  "activities": [
+    {
+      "name": "Reunión diálogo de desempeño de seguridad",
+      "planned": 17,
+      "done": 7
+    },
+    {
+      "name": "Programa de Entrenamiento",
+      "planned": 34,
+      "done": 2
+    },
+    {
+      "name": "Verificación Operacional / Confirmación del Proceso",
+      "planned": 68,
+      "done": 3
+    },
+    {
+      "name": "Estrategias de control",
+      "planned": 49,
+      "done": 3
+    },
+    {
+      "name": "Reportabilidad MCEN (SAP)",
+      "planned": 68,
+      "done": 4
+    },
+    {
+      "name": "Salud Ocupacional",
+      "planned": 26,
+      "done": 0
+    },
+    {
+      "name": "Reporte YO DIGO NO",
+      "planned": 51,
+      "done": 1
+    },
+    {
+      "name": "Cambio de Turno Seguro",
+      "planned": 62,
+      "done": 0
+    },
+    {
+      "name": "Reconocimiento",
+      "planned": 17,
+      "done": 1
+    }
+  ],
+  "shifts": [
+    {
+      "name": "10x10 A",
+      "value": 0.020833333333333332
+    },
+    {
+      "name": "10x10 B",
+      "value": 0.04861111111111111
+    },
+    {
+      "name": "10x10 C y D",
+      "value": 0.15
+    },
+    {
+      "name": "4x3 y FQ",
+      "value": 0.07575757575757576
+    }
+  ],
+  "source": "ALCO ICV DIC 26.xlsx",
+  "updated": "Corte del archivo compartido, diciembre 2026"
+}

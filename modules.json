@@ -1,0 +1,437 @@
+{
+  "prosemeh": {
+    "kpi": {
+      "anio": 2026,
+      "mes": 12,
+      "empresa": "ICV",
+      "contrato": "SERVICIO DE MOVIMIENTO DE MATERIALES, RAJO POLO SUR",
+      "adm_eecc": "RENATO COVARRUBIAS",
+      "adm_cen": "JUAN PABLO GUTIERREZ",
+      "plazo_insp": 5,
+      "cinta_mes": "Blanco",
+      "mehm_activas": 21,
+      "pct_insp_mes": 0.6190476190476191,
+      "no_operar": 1,
+      "pct_programa": 0.9180327868852459,
+      "pct_matriz": 0.7790697674418605,
+      "pct_cert": 0.9090909090909091,
+      "pct_mano": 0.6,
+      "pct_mant": 0.7647058823529411,
+      "pct_fichas": 0.9,
+      "haz_abiertos": 2,
+      "haz_vencidos": 1,
+      "pct_haz_cerrados": 0.5,
+      "pct_capac": 0.8260869565217391,
+      "riesgos_sin_control": 5,
+      "insp_total": 234,
+      "insp_noconf": 2,
+      "cat_registrados": 153,
+      "cat_sin_codigo": 131,
+      "haz_total": 6,
+      "haz_hap_pend": 2
+    },
+    "elements": [
+      {
+        "name": "1. Programa y responsabilidades",
+        "value": 0.8333333333333334
+      },
+      {
+        "name": "2. Catastro e identificación",
+        "value": 0.8
+      },
+      {
+        "name": "3. Evaluación de riesgos",
+        "value": 0.6666666666666666
+      },
+      {
+        "name": "4. Controles integrados",
+        "value": 0.8
+      },
+      {
+        "name": "5. Controles no integrados",
+        "value": 0.78125
+      },
+      {
+        "name": "6. Seguimiento",
+        "value": 0.6666666666666666
+      }
+    ],
+    "note": "El libro contiene estados precargados de EJEMPLO; no constituyen verificación real."
+  },
+  "cphs": {
+    "planned": 41,
+    "done": 25,
+    "rescheduled": 1,
+    "pending": 15,
+    "onTime": 0.9615384615384616,
+    "areas": [
+      {
+        "name": "Gestión y funcionamiento del comité",
+        "planned": 10,
+        "done": 7
+      },
+      {
+        "name": "Inspecciones en terreno",
+        "planned": 7,
+        "done": 5
+      },
+      {
+        "name": "Observaciones y verificaciones en terreno",
+        "planned": 10,
+        "done": 5
+      },
+      {
+        "name": "Liderazgo y participación",
+        "planned": 5,
+        "done": 4
+      },
+      {
+        "name": "Investigación de accidentes y estadística",
+        "planned": 4,
+        "done": 1
+      },
+      {
+        "name": "Capacitación y formación",
+        "planned": 4,
+        "done": 3
+      },
+      {
+        "name": "Salud ocupacional, emergencias y cumplimiento",
+        "planned": 1,
+        "done": 0
+      }
+    ],
+    "months": [
+      {
+        "name": "ENE",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "FEB",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "MAR",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "ABR",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "MAY",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "JUN",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "JUL",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "AGO",
+        "planned": 0,
+        "done": 0
+      },
+      {
+        "name": "SEP",
+        "planned": 1,
+        "done": 1
+      },
+      {
+        "name": "OCT",
+        "planned": 8,
+        "done": 7
+      },
+      {
+        "name": "NOV",
+        "planned": 16,
+        "done": 13
+      },
+      {
+        "name": "DIC",
+        "planned": 16,
+        "done": 4
+      }
+    ]
+  },
+  "edc": {
+    "shown": "24 de 24",
+    "applicability": 0.9368723098995696,
+    "performance": 0.8964987714987716,
+    "answers": 2068,
+    "red": 6,
+    "nodata": 4,
+    "criticalNo": 19,
+    "items": [
+      {
+        "name": "OPERACIÓN TRABAJOS EN ALTURA N° 4",
+        "number": 4,
+        "yes": 79,
+        "no": 39,
+        "applicability": 0.6694915254237288,
+        "performance": 0.9375
+      },
+      {
+        "name": "HUMOS Y POLVOS METALICOS N° 34",
+        "number": 25,
+        "yes": 38,
+        "no": 13,
+        "applicability": 0.7450980392156863,
+        "performance": 0.8421052631578947
+      },
+      {
+        "name": "PREVENCION FATIGA Y SOMNOLENCIA N° 34",
+        "number": 41,
+        "yes": 31,
+        "no": 7,
+        "applicability": 0.8157894736842105,
+        "performance": null
+      },
+      {
+        "name": "PREVENCION FATIGA Y SOMNOLENCIA N° 34",
+        "number": 34,
+        "yes": 33,
+        "no": 5,
+        "applicability": 0.868421052631579,
+        "performance": 1
+      },
+      {
+        "name": "OPERACIÓN INTERACCIÓN CON PARTES MOVILES N° 5",
+        "number": 5,
+        "yes": 51,
+        "no": 4,
+        "applicability": 0.9272727272727272,
+        "performance": null
+      },
+      {
+        "name": "RIESGO PSICOSOCIAL N°30",
+        "number": 30,
+        "yes": 110,
+        "no": 6,
+        "applicability": 0.9482758620689655,
+        "performance": 1
+      },
+      {
+        "name": "OPERACIÓN EQUIPOS PESADOS N° 2",
+        "number": 2,
+        "yes": 78,
+        "no": 4,
+        "applicability": 0.9512195121951219,
+        "performance": 0.9529914529914529
+      },
+      {
+        "name": "OPERACIÓN DE PERFORACIÓN N°15",
+        "number": 15,
+        "yes": 103,
+        "no": 5,
+        "applicability": 0.9537037037037037,
+        "performance": 0.9537037037037037
+      },
+      {
+        "name": "OPERACIÓN EQUIPOS LIVIANO N°1",
+        "number": 1,
+        "yes": 112,
+        "no": 3,
+        "applicability": 0.9739130434782609,
+        "performance": 0.9739130434782609
+      },
+      {
+        "name": "CONSTRUCCION Y OPERACIÓN DE TALUDES N° 10",
+        "number": 10,
+        "yes": 87,
+        "no": 2,
+        "applicability": 0.9775280898876404,
+        "performance": 0.975
+      },
+      {
+        "name": "MANTENCIÓN DE NEUMATICOS MINEROS N°45",
+        "number": 45,
+        "yes": 37,
+        "no": 0,
+        "applicability": 1,
+        "performance": null
+      },
+      {
+        "name": "OPERACIÓN DE ALMACENAJE TRASLADO DE MATERIALES U OBJETOS Y VUELO DE DRONES N°20",
+        "number": 20,
+        "yes": 4,
+        "no": 0,
+        "applicability": 1,
+        "performance": null
+      },
+      {
+        "name": "MANEJO DE EXPLOSIVOS Y FRAGMENTACION DE ROCA N°14",
+        "number": 14,
+        "yes": 8,
+        "no": 0,
+        "applicability": 1,
+        "performance": null
+      },
+      {
+        "name": "INTERACCIÓN CON ENERGÍA HIDRÁULICA N°9",
+        "number": 9,
+        "yes": 24,
+        "no": 0,
+        "applicability": 1,
+        "performance": null
+      },
+      {
+        "name": "INTERACCIÓN CON ENERGÍA ELÉCTRICA N°8",
+        "number": 8,
+        "yes": 14,
+        "no": 0,
+        "applicability": 1,
+        "performance": null
+      },
+      {
+        "name": "OPERACIÓN DE IZAJE N° 3",
+        "number": 3,
+        "yes": 86,
+        "no": 0,
+        "applicability": 1,
+        "performance": 0.6511627906976745
+      },
+      {
+        "name": "MANEJO MANUAL DE CARGA N°26",
+        "number": 26,
+        "yes": 72,
+        "no": 0,
+        "applicability": 1,
+        "performance": 0.6597222222222222
+      },
+      {
+        "name": "INTERACCION CON ENERGIA NEUMATICA°12",
+        "number": 12,
+        "yes": 126,
+        "no": 0,
+        "applicability": 1,
+        "performance": 0.6875
+      },
+      {
+        "name": "PREVENCION DE LA SILICOSIS N°33",
+        "number": 33,
+        "yes": 19,
+        "no": 0,
+        "applicability": 1,
+        "performance": 0.7777777777777778
+      },
+      {
+        "name": "OPERACIÓN DE NEUMATICOS MINEROS N°17",
+        "number": 17,
+        "yes": 194,
+        "no": 0,
+        "applicability": 1,
+        "performance": 0.9772727272727273
+      },
+      {
+        "name": "Manejo de Soluciones Ácidas, Aciduladas y Sustancias Peligrosas N°13",
+        "number": 13,
+        "yes": 0,
+        "no": 0,
+        "applicability": null,
+        "performance": null
+      },
+      {
+        "name": "OPERACIÓN EQUIPOS AUTONOMOS N°28",
+        "number": 28,
+        "yes": 0,
+        "no": 0,
+        "applicability": null,
+        "performance": null
+      },
+      {
+        "name": "PREVENCION DE HIPOACUSIA N°32",
+        "number": 32,
+        "yes": 0,
+        "no": 0,
+        "applicability": null,
+        "performance": null
+      },
+      {
+        "name": "OPERACIONES DE TIRO Y ARRASTRE N°46",
+        "number": 46,
+        "yes": 0,
+        "no": 0,
+        "applicability": null,
+        "performance": null
+      }
+    ]
+  },
+  "ssoma": {
+    "planned": 985,
+    "done": 14,
+    "rate": 1.4213197969543148,
+    "months": [
+      {
+        "name": "Ene",
+        "planned": 97,
+        "done": 11
+      },
+      {
+        "name": "Feb",
+        "planned": 190,
+        "done": 12
+      },
+      {
+        "name": "Mar",
+        "planned": 280,
+        "done": 13
+      },
+      {
+        "name": "Abr",
+        "planned": 367,
+        "done": 13
+      },
+      {
+        "name": "May",
+        "planned": 445,
+        "done": 14
+      },
+      {
+        "name": "Jun",
+        "planned": 524,
+        "done": 14
+      },
+      {
+        "name": "Jul",
+        "planned": 601,
+        "done": 14
+      },
+      {
+        "name": "Ago",
+        "planned": 678,
+        "done": 14
+      },
+      {
+        "name": "Sep",
+        "planned": 754,
+        "done": 14
+      },
+      {
+        "name": "Oct",
+        "planned": 830,
+        "done": 14
+      },
+      {
+        "name": "Nov",
+        "planned": 908,
+        "done": 14
+      },
+      {
+        "name": "Dic",
+        "planned": 985,
+        "done": 14
+      }
+    ]
+  }
+}
